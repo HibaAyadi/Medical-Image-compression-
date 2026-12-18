@@ -1,0 +1,20 @@
+# data and results are never committed
+data/*
+!data/README.md
+models/*/weights/*
+!models/*/weights/.gitkeep
+models/*/results/
+comparisons/
+
+# python / jupyter / editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+venv_*/
+.pytest_cache/
+.idea/
+.vscode/
+*.log
+nohup.out

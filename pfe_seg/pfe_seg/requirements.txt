@@ -1,0 +1,11 @@
+# Install torch first (matching the cluster CUDA), then:  pip install -r requirements.txt
+numpy
+scipy
+pandas
+nibabel
+pynrrd
+matplotlib
+jupyter
+nbformat
+TotalSegmentator   # only needed for the totalseg_* models and for generating automatic liver masks
+pytest             # tests
